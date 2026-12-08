@@ -1,0 +1,862 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="57" passed="57" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٣٧ EET" name="OrangeHRM Automation Suite" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٣١ EET" duration-ms="414770">
+    <groups>
+      <group name="A">
+        <method signature="LoginTests.usernameWithSpecialCharactersIsRejected()[pri:0, instance:tests.LoginTests@2d7275fc]" name="usernameWithSpecialCharactersIsRejected" class="tests.LoginTests"/>
+      </group> <!-- A -->
+    </groups>
+    <test started-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٣٧ EET" name="OrangeHRM UI Tests" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٣١ EET" duration-ms="414770">
+      <class name="tests.Leave">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.Leave@3349e9bb]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٥٧ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٠٧ EET" duration-ms="9549" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyLeaveListPageOpens()[pri:0, instance:tests.Leave@3349e9bb]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٠٧ EET" name="verifyLeaveListPageOpens" description="TC-LV-001 - Verify Leave List page opens successfully" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٠٧ EET" duration-ms="592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLeaveListPageOpens -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.Leave@3349e9bb]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٠٧ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٠٨ EET" duration-ms="279" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyLeaveListPageOpens status=SUCCESS method=Leave.verifyLeaveListPageOpens()[pri:0, instance:tests.Leave@3349e9bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.Leave@3349e9bb]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٠٨ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:١٥ EET" duration-ms="7172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyLeaveListSearchFilters()[pri:0, instance:tests.Leave@3349e9bb]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:١٥ EET" name="verifyLeaveListSearchFilters" description="TC-LV-002 - Verify Leave List search filters are displayed" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:١٥ EET" duration-ms="665" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLeaveListSearchFilters -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.Leave@3349e9bb]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:١٥ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:١٦ EET" duration-ms="219" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyLeaveListSearchFilters status=SUCCESS method=Leave.verifyLeaveListSearchFilters()[pri:0, instance:tests.Leave@3349e9bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.Leave@3349e9bb]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:١٦ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٢٣ EET" duration-ms="7432" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyLeaveListTable()[pri:0, instance:tests.Leave@3349e9bb]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٢٣ EET" name="verifyLeaveListTable" description="TC-LV-004 - Verify Leave List table is displayed" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٢٤ EET" duration-ms="655" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLeaveListTable -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.Leave@3349e9bb]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٢٤ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٢٤ EET" duration-ms="211" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyLeaveListTable status=SUCCESS method=Leave.verifyLeaveListTable()[pri:0, instance:tests.Leave@3349e9bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.Leave@3349e9bb]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٢٤ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٣١ EET" duration-ms="6797" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifySearchAndResetButtons()[pri:0, instance:tests.Leave@3349e9bb]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٣١ EET" name="verifySearchAndResetButtons" description="TC-LV-003 - Verify Search and Reset buttons are displayed" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٣١ EET" duration-ms="566" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchAndResetButtons -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.Leave@3349e9bb]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٣١ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٨:٣١ EET" duration-ms="201" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifySearchAndResetButtons status=SUCCESS method=Leave.verifySearchAndResetButtons()[pri:0, instance:tests.Leave@3349e9bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.Leave -->
+      <class name="tests.LoginTests">
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٣٧ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٤١ EET" duration-ms="4559" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="allLoginFieldsAreEnabled()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٤١ EET" name="allLoginFieldsAreEnabled" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٤١ EET" duration-ms="81" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- allLoginFieldsAreEnabled -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٤١ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٤٢ EET" duration-ms="231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٤٢ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٤٥ EET" duration-ms="3329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="dashboardRedirectsToLoginAfterLogout()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٤٥ EET" name="dashboardRedirectsToLoginAfterLogout" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٥٠ EET" duration-ms="4878" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dashboardRedirectsToLoginAfterLogout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٥٠ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٥٠ EET" duration-ms="201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٥٠ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٥٤ EET" duration-ms="4296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="dashboardRedirectsToLoginWithoutAuthentication()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٥٤ EET" name="dashboardRedirectsToLoginWithoutAuthentication" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٥٥ EET" duration-ms="1177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dashboardRedirectsToLoginWithoutAuthentication -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٥٥ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٥٦ EET" duration-ms="262" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٥٦ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٥٩ EET" duration-ms="3440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="emptyPasswordShowsRequiredMessage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٥٩ EET" name="emptyPasswordShowsRequiredMessage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥١:٥٩ EET" duration-ms="333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyPasswordShowsRequiredMessage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٠٠ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٠٠ EET" duration-ms="222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٠٠ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٠٤ EET" duration-ms="4306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="emptyUsernameAndPasswordShowRequiredMessages()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٠٤ EET" name="emptyUsernameAndPasswordShowRequiredMessages" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٠٤ EET" duration-ms="319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyUsernameAndPasswordShowRequiredMessages -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٠٤ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٠٥ EET" duration-ms="218" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٠٥ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٠٨ EET" duration-ms="3445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="emptyUsernameShowsRequiredMessage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٠٨ EET" name="emptyUsernameShowsRequiredMessage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٠٨ EET" duration-ms="310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyUsernameShowsRequiredMessage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٠٨ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٠٩ EET" duration-ms="193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٠٩ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:١٤ EET" duration-ms="5877" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="invalidPasswordShowsGenericError()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:١٤ EET" name="invalidPasswordShowsGenericError" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:١٦ EET" duration-ms="1662" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidPasswordShowsGenericError -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:١٦ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:١٦ EET" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:١٦ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٢٠ EET" duration-ms="3470" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="invalidUsernameAndPasswordShowGenericError()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٢٠ EET" name="invalidUsernameAndPasswordShowGenericError" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٢١ EET" duration-ms="1462" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidUsernameAndPasswordShowGenericError -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٢١ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٢١ EET" duration-ms="191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٢١ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٢٧ EET" duration-ms="6104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="invalidUsernameShowsGenericError()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٢٧ EET" name="invalidUsernameShowsGenericError" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٢٩ EET" duration-ms="1472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidUsernameShowsGenericError -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٢٩ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٢٩ EET" duration-ms="209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٢٩ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٣٣ EET" duration-ms="4027" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="loginButtonIsVisible()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٣٣ EET" name="loginButtonIsVisible" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٣٣ EET" duration-ms="28" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginButtonIsVisible -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٣٣ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٣٣ EET" duration-ms="224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٣٣ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٣٧ EET" duration-ms="3311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="loginPageTitleIsOrangeHrm()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٣٧ EET" name="loginPageTitleIsOrangeHrm" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٣٧ EET" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageTitleIsOrangeHrm -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٣٧ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٣٧ EET" duration-ms="181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٣٧ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٤١ EET" duration-ms="4234" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="loginUsingEnterKey()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٤١ EET" name="loginUsingEnterKey" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٤٣ EET" duration-ms="1765" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginUsingEnterKey -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٤٣ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٤٣ EET" duration-ms="244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٤٣ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٥١ EET" duration-ms="7471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="passwordFieldIsMasked()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٥١ EET" name="passwordFieldIsMasked" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٥١ EET" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- passwordFieldIsMasked -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٥١ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٥١ EET" duration-ms="190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٥١ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٥٥ EET" duration-ms="4216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="passwordFieldIsVisible()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٥٥ EET" name="passwordFieldIsVisible" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٥٥ EET" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- passwordFieldIsVisible -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٥٥ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٥٥ EET" duration-ms="222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٢:٥٥ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٠١ EET" duration-ms="5914" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="refreshAfterSuccessfulLoginKeepsDashboardAccessible()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٠١ EET" name="refreshAfterSuccessfulLoginKeepsDashboardAccessible" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٠٤ EET" duration-ms="2589" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- refreshAfterSuccessfulLoginKeepsDashboardAccessible -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٠٤ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٠٤ EET" duration-ms="215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٠٤ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٠٨ EET" duration-ms="3441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="successfulLoginAfterFailedAttempt()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٠٨ EET" name="successfulLoginAfterFailedAttempt" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:١١ EET" duration-ms="3157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- successfulLoginAfterFailedAttempt -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:١١ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:١١ EET" duration-ms="246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:١١ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:١٤ EET" duration-ms="3421" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="successfulLogoutReturnsToLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:١٤ EET" name="successfulLogoutReturnsToLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:١٨ EET" duration-ms="3652" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- successfulLogoutReturnsToLoginPage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:١٨ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:١٨ EET" duration-ms="211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:١٨ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٢٢ EET" duration-ms="3345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="usernameFieldIsVisible()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٢٢ EET" name="usernameFieldIsVisible" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٢٢ EET" duration-ms="28" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- usernameFieldIsVisible -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٢٢ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٢٢ EET" duration-ms="208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٢٢ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٢٥ EET" duration-ms="3428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="usernameWithSpecialCharactersIsRejected()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٢٥ EET" name="usernameWithSpecialCharactersIsRejected" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٢٧ EET" duration-ms="1477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- usernameWithSpecialCharactersIsRejected -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٢٧ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٢٧ EET" duration-ms="219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٢٧ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٣٠ EET" duration-ms="3244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="validUsernameAndPassword()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٣٠ EET" name="validUsernameAndPassword" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٣٢ EET" duration-ms="1754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validUsernameAndPassword -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٣٢ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٣٢ EET" duration-ms="219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٣٢ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٣٥ EET" duration-ms="3211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="veryLongPasswordIsRejected()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٣٥ EET" name="veryLongPasswordIsRejected" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٣٨ EET" duration-ms="2250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- veryLongPasswordIsRejected -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٣٨ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٣٨ EET" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٣٨ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٤١ EET" duration-ms="3517" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="veryLongUsernameIsRejected()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٤١ EET" name="veryLongUsernameIsRejected" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٤٣ EET" duration-ms="1926" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- veryLongUsernameIsRejected -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٤٣ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٤٣ EET" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٤٣ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٤٧ EET" duration-ms="3483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="whitespaceOnlyPasswordIsRejected()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٤٧ EET" name="whitespaceOnlyPasswordIsRejected" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٤٧ EET" duration-ms="323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- whitespaceOnlyPasswordIsRejected -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٤٧ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٤٧ EET" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٤٧ EET" name="openLoginPage" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٥١ EET" duration-ms="3594" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="whitespaceOnlyUsernameIsRejected()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٥١ EET" name="whitespaceOnlyUsernameIsRejected" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٥١ EET" duration-ms="326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- whitespaceOnlyUsernameIsRejected -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.LoginTests@2d7275fc]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٥١ EET" name="closeBrowser" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٥٢ EET" duration-ms="177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- tests.LoginTests -->
+      <class name="tests.DashboardTests">
+        <test-method is-config="true" signature="setUpAndLogIn()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٥٢ EET" name="setUpAndLogIn" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٥٧ EET" duration-ms="5161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpAndLogIn -->
+        <test-method signature="adminSidebarOpensSystemUsers()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٥٧ EET" name="adminSidebarOpensSystemUsers" description="TC-DSH-03 | Admin sidebar item opens System Users" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٥٩ EET" duration-ms="1756" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adminSidebarOpensSystemUsers -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٥٩ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٥٩ EET" duration-ms="226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUpAndLogIn()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٣:٥٩ EET" name="setUpAndLogIn" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٠٤ EET" duration-ms="5497" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpAndLogIn -->
+        <test-method signature="allRequiredDashboardWidgetsAreDisplayed()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٠٤ EET" name="allRequiredDashboardWidgetsAreDisplayed" description="TC-DSH-02 | All in-scope dashboard widgets are displayed" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٠٥ EET" duration-ms="305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- allRequiredDashboardWidgetsAreDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٠٥ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٠٥ EET" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUpAndLogIn()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٠٥ EET" name="setUpAndLogIn" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:١٠ EET" duration-ms="5161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpAndLogIn -->
+        <test-method signature="applyLeaveQuickLaunchOpensDestination()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:١٠ EET" name="applyLeaveQuickLaunchOpensDestination" description="TC-DSH-09 | Apply Leave Quick Launch opens its destination" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:١١ EET" duration-ms="1011" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- applyLeaveQuickLaunchOpensDestination -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:١١ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:١١ EET" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUpAndLogIn()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:١١ EET" name="setUpAndLogIn" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:١٦ EET" duration-ms="5267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpAndLogIn -->
+        <test-method signature="assignLeaveQuickLaunchOpensDestination()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:١٦ EET" name="assignLeaveQuickLaunchOpensDestination" description="TC-DSH-06 | Assign Leave Quick Launch opens its destination" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:١٧ EET" duration-ms="978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- assignLeaveQuickLaunchOpensDestination -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:١٧ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:١٨ EET" duration-ms="201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUpAndLogIn()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:١٨ EET" name="setUpAndLogIn" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٢٣ EET" duration-ms="5345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpAndLogIn -->
+        <test-method signature="dashboardHeadingAndSidebarAreDisplayed()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٢٣ EET" name="dashboardHeadingAndSidebarAreDisplayed" description="TC-DSH-01 | Dashboard heading and sidebar are displayed" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٢٣ EET" duration-ms="158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dashboardHeadingAndSidebarAreDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٢٣ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٢٣ EET" duration-ms="296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUpAndLogIn()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٢٣ EET" name="setUpAndLogIn" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٢٨ EET" duration-ms="5058" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpAndLogIn -->
+        <test-method signature="leaveListQuickLaunchOpensDestination()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٢٨ EET" name="leaveListQuickLaunchOpensDestination" description="TC-DSH-07 | Leave List Quick Launch opens its destination" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٢٩ EET" duration-ms="1015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- leaveListQuickLaunchOpensDestination -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٢٩ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٣٠ EET" duration-ms="237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUpAndLogIn()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٣٠ EET" name="setUpAndLogIn" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٣٥ EET" duration-ms="5684" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpAndLogIn -->
+        <test-method signature="leaveSidebarOpensLeaveList()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٣٥ EET" name="leaveSidebarOpensLeaveList" description="TC-DSH-05 | Leave sidebar item opens Leave List" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٣٧ EET" duration-ms="1459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- leaveSidebarOpensLeaveList -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٣٧ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٣٧ EET" duration-ms="233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUpAndLogIn()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٣٧ EET" name="setUpAndLogIn" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٤٦ EET" duration-ms="8545" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpAndLogIn -->
+        <test-method signature="myLeaveQuickLaunchOpensDestination()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٤٦ EET" name="myLeaveQuickLaunchOpensDestination" description="TC-DSH-10 | My Leave Quick Launch opens its destination" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٤٧ EET" duration-ms="986" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myLeaveQuickLaunchOpensDestination -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٤٧ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٤٧ EET" duration-ms="255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUpAndLogIn()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٤٧ EET" name="setUpAndLogIn" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٥٢ EET" duration-ms="4994" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpAndLogIn -->
+        <test-method signature="myTimesheetQuickLaunchOpensDestination()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٥٢ EET" name="myTimesheetQuickLaunchOpensDestination" description="TC-DSH-11 | My Timesheet Quick Launch opens its destination" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٥٤ EET" duration-ms="1679" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myTimesheetQuickLaunchOpensDestination -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٥٤ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٥٤ EET" duration-ms="287" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUpAndLogIn()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٥٤ EET" name="setUpAndLogIn" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٥٩ EET" duration-ms="5329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpAndLogIn -->
+        <test-method signature="pimSidebarOpensEmployeeList()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٤:٥٩ EET" name="pimSidebarOpensEmployeeList" description="TC-DSH-04 | PIM sidebar item opens Employee Information" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٠١ EET" duration-ms="1660" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pimSidebarOpensEmployeeList -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٠١ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٠١ EET" duration-ms="230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUpAndLogIn()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٠١ EET" name="setUpAndLogIn" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٠٦ EET" duration-ms="4970" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpAndLogIn -->
+        <test-method signature="timesheetsQuickLaunchOpensDestination()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٠٦ EET" name="timesheetsQuickLaunchOpensDestination" description="TC-DSH-08 | Timesheets Quick Launch opens its destination" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٠٧ EET" duration-ms="976" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- timesheetsQuickLaunchOpensDestination -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DashboardTests@35e2d654]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٠٧ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٠٧ EET" duration-ms="225" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.DashboardTests -->
+      <class name="tests.PIMAddEditEmployeeTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٤١ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٤٧ EET" duration-ms="6069" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addEmployeeWithValidDataShowsPersonalDetailsAndSuccess()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٤٧ EET" name="addEmployeeWithValidDataShowsPersonalDetailsAndSuccess" description="TC-PIM-ADD-01: Create an employee with valid data" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٥٢ EET" duration-ms="5368" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addEmployeeWithValidDataShowsPersonalDetailsAndSuccess -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٥٢ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٥٣ EET" duration-ms="202" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addEmployeeWithValidDataShowsPersonalDetailsAndSuccess status=SUCCESS method=PIMAddEditEmployeeTests.addEmployeeWithValidDataShowsPersonalDetailsAndSuccess()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٥٣ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٥٩ EET" duration-ms="6372" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="bothRequiredNameFieldsAreValidatedWhenEmpty()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٥٩ EET" name="bothRequiredNameFieldsAreValidatedWhenEmpty" description="TC-PIM-ADD-05: First Name and Last Name are both required" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٠٠ EET" duration-ms="1159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bothRequiredNameFieldsAreValidatedWhenEmpty -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٠٠ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٠٠ EET" duration-ms="181" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=bothRequiredNameFieldsAreValidatedWhenEmpty status=SUCCESS method=PIMAddEditEmployeeTests.bothRequiredNameFieldsAreValidatedWhenEmpty()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٠٠ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٠٦ EET" duration-ms="5863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="firstNameAcceptsMaximumLengthOfThirtyCharacters()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٠٦ EET" name="firstNameAcceptsMaximumLengthOfThirtyCharacters" description="TC-PIM-ADD-06: First Name accepts exactly 30 characters" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٠٦ EET" duration-ms="187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- firstNameAcceptsMaximumLengthOfThirtyCharacters -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٠٦ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٠٧ EET" duration-ms="158" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=firstNameAcceptsMaximumLengthOfThirtyCharacters status=SUCCESS method=PIMAddEditEmployeeTests.firstNameAcceptsMaximumLengthOfThirtyCharacters()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٠٧ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:١٣ EET" duration-ms="6389" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="firstNameExceedingMaximumLengthShowsValidation()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:١٣ EET" name="firstNameExceedingMaximumLengthShowsValidation" description="TC-PIM-ADD-07: First Name exceeding 30 characters is rejected" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:١٣ EET" duration-ms="216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- firstNameExceedingMaximumLengthShowsValidation -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:١٣ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:١٣ EET" duration-ms="153" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=firstNameExceedingMaximumLengthShowsValidation status=SUCCESS method=PIMAddEditEmployeeTests.firstNameExceedingMaximumLengthShowsValidation()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:١٣ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٢١ EET" duration-ms="7228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="firstNameIsRequired()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٢١ EET" name="firstNameIsRequired" description="TC-PIM-ADD-03: First Name is required" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٢٢ EET" duration-ms="1754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- firstNameIsRequired -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٢٢ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٢٣ EET" duration-ms="180" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=firstNameIsRequired status=SUCCESS method=PIMAddEditEmployeeTests.firstNameIsRequired()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٢٣ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٢٩ EET" duration-ms="6165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="lastNameExceedingMaximumLengthShowsValidation()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٢٩ EET" name="lastNameExceedingMaximumLengthShowsValidation" description="TC-PIM-ADD-09: Last Name exceeding 30 characters is rejected" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٢٩ EET" duration-ms="135" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lastNameExceedingMaximumLengthShowsValidation -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٢٩ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٢٩ EET" duration-ms="156" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=lastNameExceedingMaximumLengthShowsValidation status=SUCCESS method=PIMAddEditEmployeeTests.lastNameExceedingMaximumLengthShowsValidation()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٢٩ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٣٦ EET" duration-ms="7296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="lastNameIsRequired()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٣٦ EET" name="lastNameIsRequired" description="TC-PIM-ADD-04: Last Name is required" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٣٨ EET" duration-ms="1273" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lastNameIsRequired -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٣٨ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٣٨ EET" duration-ms="308" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=lastNameIsRequired status=SUCCESS method=PIMAddEditEmployeeTests.lastNameIsRequired()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٣٨ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٤٤ EET" duration-ms="6413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="middleNameExceedingMaximumLengthShowsValidation()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٤٤ EET" name="middleNameExceedingMaximumLengthShowsValidation" description="TC-PIM-ADD-08: Middle Name exceeding 30 characters is rejected" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٤٤ EET" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- middleNameExceedingMaximumLengthShowsValidation -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٤٤ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٤٥ EET" duration-ms="199" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=middleNameExceedingMaximumLengthShowsValidation status=SUCCESS method=PIMAddEditEmployeeTests.middleNameExceedingMaximumLengthShowsValidation()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٤٥ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٥١ EET" duration-ms="6143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="newlyAddedEmployeeAppearsInEmployeeListSearch()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٥١ EET" name="newlyAddedEmployeeAppearsInEmployeeListSearch" description="TC-PIM-ADD-02: Find the newly created employee in Employee List" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٥٧ EET" duration-ms="6043" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- newlyAddedEmployeeAppearsInEmployeeListSearch -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٥٧ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٧:٥٧ EET" duration-ms="262" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=newlyAddedEmployeeAppearsInEmployeeListSearch status=SUCCESS method=PIMAddEditEmployeeTests.newlyAddedEmployeeAppearsInEmployeeListSearch()[pri:0, instance:tests.PIMAddEditEmployeeTests@3c19aaa5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.PIMAddEditEmployeeTests -->
+      <class name="tests.PIMEmployeeListTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٠٧ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:١٥ EET" duration-ms="7357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchByEmployeeIdReturnsMatchingEmployee()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:١٥ EET" name="searchByEmployeeIdReturnsMatchingEmployee" description="TC-PIM-LIST-07: Search by Employee ID" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:١٧ EET" duration-ms="2816" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchByEmployeeIdReturnsMatchingEmployee -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:١٧ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:١٨ EET" duration-ms="199" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=searchByEmployeeIdReturnsMatchingEmployee status=SUCCESS method=PIMEmployeeListTests.searchByEmployeeIdReturnsMatchingEmployee()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:١٨ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٢٥ EET" duration-ms="6919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchByEmployeeNameReturnsMatchingEmployeeOnly()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٢٥ EET" name="searchByEmployeeNameReturnsMatchingEmployeeOnly" description="TC-PIM-LIST-06: Search by Employee Name" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٢٩ EET" duration-ms="4016" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchByEmployeeNameReturnsMatchingEmployeeOnly -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٢٩ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٢٩ EET" duration-ms="178" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=searchByEmployeeNameReturnsMatchingEmployeeOnly status=SUCCESS method=PIMEmployeeListTests.searchByEmployeeNameReturnsMatchingEmployeeOnly()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٢٩ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٣٦ EET" duration-ms="7349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchByEmploymentStatusReturnsMatchingRecords()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٣٦ EET" name="searchByEmploymentStatusReturnsMatchingRecords" description="TC-PIM-LIST-08: Search by Employment Status" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٤٠ EET" duration-ms="3660" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchByEmploymentStatusReturnsMatchingRecords -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٤٠ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٤٠ EET" duration-ms="199" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=searchByEmploymentStatusReturnsMatchingRecords status=SUCCESS method=PIMEmployeeListTests.searchByEmploymentStatusReturnsMatchingRecords()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٤٠ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٤٧ EET" duration-ms="7285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchUsingEmployeeNameAndIdTogether()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٤٧ EET" name="searchUsingEmployeeNameAndIdTogether" description="TC-PIM-LIST-09: Search Using Combined Filters" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٥٢ EET" duration-ms="4928" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchUsingEmployeeNameAndIdTogether -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٥٢ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٥٢ EET" duration-ms="282" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=searchUsingEmployeeNameAndIdTogether status=SUCCESS method=PIMEmployeeListTests.searchUsingEmployeeNameAndIdTogether()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٥:٥٢ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٠٣ EET" duration-ms="10348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyActionButtonsAreVisible()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٠٣ EET" name="verifyActionButtonsAreVisible" description="TC-PIM-LIST-03: Verify Action Buttons" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٠٣ EET" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyActionButtonsAreVisible -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٠٣ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٠٣ EET" duration-ms="243" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyActionButtonsAreVisible status=SUCCESS method=PIMEmployeeListTests.verifyActionButtonsAreVisible()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٠٣ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:١١ EET" duration-ms="8032" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyAllSearchFiltersAreDisplayed()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:١١ EET" name="verifyAllSearchFiltersAreDisplayed" description="TC-PIM-LIST-02: Verify Search Filters" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:١٢ EET" duration-ms="558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllSearchFiltersAreDisplayed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:١٢ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:١٢ EET" duration-ms="194" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyAllSearchFiltersAreDisplayed status=SUCCESS method=PIMEmployeeListTests.verifyAllSearchFiltersAreDisplayed()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:١٢ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:١٩ EET" duration-ms="7200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyEmployeeListPageAndHeading()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:١٩ EET" name="verifyEmployeeListPageAndHeading" description="TC-PIM-LIST-01: Verify Employee List Page" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:١٩ EET" duration-ms="50" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmployeeListPageAndHeading -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:١٩ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:١٩ EET" duration-ms="168" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyEmployeeListPageAndHeading status=SUCCESS method=PIMEmployeeListTests.verifyEmployeeListPageAndHeading()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:١٩ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٣٠ EET" duration-ms="10829" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyEmployeeTableStructure()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٣٠ EET" name="verifyEmployeeTableStructure" description="TC-PIM-LIST-04: Verify Employee Table Structure" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٣١ EET" duration-ms="459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmployeeTableStructure -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٣١ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٣١ EET" duration-ms="247" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyEmployeeTableStructure status=SUCCESS method=PIMEmployeeListTests.verifyEmployeeTableStructure()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٣١ EET" name="setUp" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٤١ EET" duration-ms="9988" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyPaginationWhenAvailable()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٤١ EET" name="verifyPaginationWhenAvailable" description="TC-PIM-LIST-05: Verify Pagination" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٤١ EET" duration-ms="37" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPaginationWhenAvailable -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd]" started-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٤١ EET" name="tearDown" finished-at="٢٠٢٦-١٢-٠٧T١٥:٥٦:٤١ EET" duration-ms="212" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyPaginationWhenAvailable status=SUCCESS method=PIMEmployeeListTests.verifyPaginationWhenAvailable()[pri:0, instance:tests.PIMEmployeeListTests@1bd4fdd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.PIMEmployeeListTests -->
+    </test> <!-- OrangeHRM UI Tests -->
+  </suite> <!-- OrangeHRM Automation Suite -->
+</testng-results>

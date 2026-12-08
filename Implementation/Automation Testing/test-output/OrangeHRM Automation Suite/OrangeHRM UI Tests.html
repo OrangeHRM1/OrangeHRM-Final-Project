@@ -1,0 +1,365 @@
+<html>
+<head>
+<title>TestNG:  OrangeHRM UI Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>OrangeHRM UI Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>57/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Dec 07 15:51:37 EET 2026</td>
+</tr>
+<tr><td>Total time:</td><td>414 seconds (414770 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.LoginTests.successfulLogoutReturnsToLoginPage()'><b>successfulLogoutReturnsToLoginPage</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.PIMAddEditEmployeeTests.lastNameIsRequired()'><b>lastNameIsRequired</b><br>Test class: tests.PIMAddEditEmployeeTests<br>Test method: TC-PIM-ADD-04: Last Name is required</td>
+<td></td>
+<td>1</td>
+<td>tests.PIMAddEditEmployeeTests@3c19aaa5</td></tr>
+<tr>
+<td title='tests.DashboardTests.myTimesheetQuickLaunchOpensDestination()'><b>myTimesheetQuickLaunchOpensDestination</b><br>Test class: tests.DashboardTests<br>Test method: TC-DSH-11 | My Timesheet Quick Launch opens its destination</td>
+<td></td>
+<td>1</td>
+<td>tests.DashboardTests@35e2d654</td></tr>
+<tr>
+<td title='tests.LoginTests.dashboardRedirectsToLoginAfterLogout()'><b>dashboardRedirectsToLoginAfterLogout</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>4</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.DashboardTests.myLeaveQuickLaunchOpensDestination()'><b>myLeaveQuickLaunchOpensDestination</b><br>Test class: tests.DashboardTests<br>Test method: TC-DSH-10 | My Leave Quick Launch opens its destination</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardTests@35e2d654</td></tr>
+<tr>
+<td title='tests.LoginTests.passwordFieldIsMasked()'><b>passwordFieldIsMasked</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.PIMAddEditEmployeeTests.middleNameExceedingMaximumLengthShowsValidation()'><b>middleNameExceedingMaximumLengthShowsValidation</b><br>Test class: tests.PIMAddEditEmployeeTests<br>Test method: TC-PIM-ADD-08: Middle Name exceeding 30 characters is rejected</td>
+<td></td>
+<td>0</td>
+<td>tests.PIMAddEditEmployeeTests@3c19aaa5</td></tr>
+<tr>
+<td title='tests.LoginTests.emptyPasswordShowsRequiredMessage()'><b>emptyPasswordShowsRequiredMessage</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.LoginTests.usernameWithSpecialCharactersIsRejected()'><b>usernameWithSpecialCharactersIsRejected</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.DashboardTests.dashboardHeadingAndSidebarAreDisplayed()'><b>dashboardHeadingAndSidebarAreDisplayed</b><br>Test class: tests.DashboardTests<br>Test method: TC-DSH-01 | Dashboard heading and sidebar are displayed</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardTests@35e2d654</td></tr>
+<tr>
+<td title='tests.Leave.verifyLeaveListSearchFilters()'><b>verifyLeaveListSearchFilters</b><br>Test class: tests.Leave<br>Test method: TC-LV-002 - Verify Leave List search filters are displayed</td>
+<td></td>
+<td>0</td>
+<td>tests.Leave@3349e9bb</td></tr>
+<tr>
+<td title='tests.LoginTests.loginUsingEnterKey()'><b>loginUsingEnterKey</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.DashboardTests.pimSidebarOpensEmployeeList()'><b>pimSidebarOpensEmployeeList</b><br>Test class: tests.DashboardTests<br>Test method: TC-DSH-04 | PIM sidebar item opens Employee Information</td>
+<td></td>
+<td>1</td>
+<td>tests.DashboardTests@35e2d654</td></tr>
+<tr>
+<td title='tests.PIMEmployeeListTests.searchByEmployeeNameReturnsMatchingEmployeeOnly()'><b>searchByEmployeeNameReturnsMatchingEmployeeOnly</b><br>Test class: tests.PIMEmployeeListTests<br>Test method: TC-PIM-LIST-06: Search by Employee Name</td>
+<td></td>
+<td>4</td>
+<td>tests.PIMEmployeeListTests@1bd4fdd</td></tr>
+<tr>
+<td title='tests.LoginTests.invalidUsernameAndPasswordShowGenericError()'><b>invalidUsernameAndPasswordShowGenericError</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.PIMEmployeeListTests.searchByEmploymentStatusReturnsMatchingRecords()'><b>searchByEmploymentStatusReturnsMatchingRecords</b><br>Test class: tests.PIMEmployeeListTests<br>Test method: TC-PIM-LIST-08: Search by Employment Status</td>
+<td></td>
+<td>3</td>
+<td>tests.PIMEmployeeListTests@1bd4fdd</td></tr>
+<tr>
+<td title='tests.PIMEmployeeListTests.verifyAllSearchFiltersAreDisplayed()'><b>verifyAllSearchFiltersAreDisplayed</b><br>Test class: tests.PIMEmployeeListTests<br>Test method: TC-PIM-LIST-02: Verify Search Filters</td>
+<td></td>
+<td>0</td>
+<td>tests.PIMEmployeeListTests@1bd4fdd</td></tr>
+<tr>
+<td title='tests.DashboardTests.assignLeaveQuickLaunchOpensDestination()'><b>assignLeaveQuickLaunchOpensDestination</b><br>Test class: tests.DashboardTests<br>Test method: TC-DSH-06 | Assign Leave Quick Launch opens its destination</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardTests@35e2d654</td></tr>
+<tr>
+<td title='tests.PIMAddEditEmployeeTests.firstNameExceedingMaximumLengthShowsValidation()'><b>firstNameExceedingMaximumLengthShowsValidation</b><br>Test class: tests.PIMAddEditEmployeeTests<br>Test method: TC-PIM-ADD-07: First Name exceeding 30 characters is rejected</td>
+<td></td>
+<td>0</td>
+<td>tests.PIMAddEditEmployeeTests@3c19aaa5</td></tr>
+<tr>
+<td title='tests.DashboardTests.leaveSidebarOpensLeaveList()'><b>leaveSidebarOpensLeaveList</b><br>Test class: tests.DashboardTests<br>Test method: TC-DSH-05 | Leave sidebar item opens Leave List</td>
+<td></td>
+<td>1</td>
+<td>tests.DashboardTests@35e2d654</td></tr>
+<tr>
+<td title='tests.LoginTests.invalidUsernameShowsGenericError()'><b>invalidUsernameShowsGenericError</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.PIMAddEditEmployeeTests.firstNameIsRequired()'><b>firstNameIsRequired</b><br>Test class: tests.PIMAddEditEmployeeTests<br>Test method: TC-PIM-ADD-03: First Name is required</td>
+<td></td>
+<td>1</td>
+<td>tests.PIMAddEditEmployeeTests@3c19aaa5</td></tr>
+<tr>
+<td title='tests.LoginTests.whitespaceOnlyPasswordIsRejected()'><b>whitespaceOnlyPasswordIsRejected</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.LoginTests.emptyUsernameShowsRequiredMessage()'><b>emptyUsernameShowsRequiredMessage</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.DashboardTests.timesheetsQuickLaunchOpensDestination()'><b>timesheetsQuickLaunchOpensDestination</b><br>Test class: tests.DashboardTests<br>Test method: TC-DSH-08 | Timesheets Quick Launch opens its destination</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardTests@35e2d654</td></tr>
+<tr>
+<td title='tests.PIMAddEditEmployeeTests.addEmployeeWithValidDataShowsPersonalDetailsAndSuccess()'><b>addEmployeeWithValidDataShowsPersonalDetailsAndSuccess</b><br>Test class: tests.PIMAddEditEmployeeTests<br>Test method: TC-PIM-ADD-01: Create an employee with valid data</td>
+<td></td>
+<td>5</td>
+<td>tests.PIMAddEditEmployeeTests@3c19aaa5</td></tr>
+<tr>
+<td title='tests.PIMEmployeeListTests.verifyActionButtonsAreVisible()'><b>verifyActionButtonsAreVisible</b><br>Test class: tests.PIMEmployeeListTests<br>Test method: TC-PIM-LIST-03: Verify Action Buttons</td>
+<td></td>
+<td>0</td>
+<td>tests.PIMEmployeeListTests@1bd4fdd</td></tr>
+<tr>
+<td title='tests.Leave.verifySearchAndResetButtons()'><b>verifySearchAndResetButtons</b><br>Test class: tests.Leave<br>Test method: TC-LV-003 - Verify Search and Reset buttons are displayed</td>
+<td></td>
+<td>0</td>
+<td>tests.Leave@3349e9bb</td></tr>
+<tr>
+<td title='tests.DashboardTests.applyLeaveQuickLaunchOpensDestination()'><b>applyLeaveQuickLaunchOpensDestination</b><br>Test class: tests.DashboardTests<br>Test method: TC-DSH-09 | Apply Leave Quick Launch opens its destination</td>
+<td></td>
+<td>1</td>
+<td>tests.DashboardTests@35e2d654</td></tr>
+<tr>
+<td title='tests.LoginTests.allLoginFieldsAreEnabled()'><b>allLoginFieldsAreEnabled</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.PIMEmployeeListTests.verifyEmployeeTableStructure()'><b>verifyEmployeeTableStructure</b><br>Test class: tests.PIMEmployeeListTests<br>Test method: TC-PIM-LIST-04: Verify Employee Table Structure</td>
+<td></td>
+<td>0</td>
+<td>tests.PIMEmployeeListTests@1bd4fdd</td></tr>
+<tr>
+<td title='tests.PIMAddEditEmployeeTests.lastNameExceedingMaximumLengthShowsValidation()'><b>lastNameExceedingMaximumLengthShowsValidation</b><br>Test class: tests.PIMAddEditEmployeeTests<br>Test method: TC-PIM-ADD-09: Last Name exceeding 30 characters is rejected</td>
+<td></td>
+<td>0</td>
+<td>tests.PIMAddEditEmployeeTests@3c19aaa5</td></tr>
+<tr>
+<td title='tests.LoginTests.passwordFieldIsVisible()'><b>passwordFieldIsVisible</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.LoginTests.usernameFieldIsVisible()'><b>usernameFieldIsVisible</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.DashboardTests.allRequiredDashboardWidgetsAreDisplayed()'><b>allRequiredDashboardWidgetsAreDisplayed</b><br>Test class: tests.DashboardTests<br>Test method: TC-DSH-02 | All in-scope dashboard widgets are displayed</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardTests@35e2d654</td></tr>
+<tr>
+<td title='tests.DashboardTests.leaveListQuickLaunchOpensDestination()'><b>leaveListQuickLaunchOpensDestination</b><br>Test class: tests.DashboardTests<br>Test method: TC-DSH-07 | Leave List Quick Launch opens its destination</td>
+<td></td>
+<td>1</td>
+<td>tests.DashboardTests@35e2d654</td></tr>
+<tr>
+<td title='tests.PIMAddEditEmployeeTests.newlyAddedEmployeeAppearsInEmployeeListSearch()'><b>newlyAddedEmployeeAppearsInEmployeeListSearch</b><br>Test class: tests.PIMAddEditEmployeeTests<br>Test method: TC-PIM-ADD-02: Find the newly created employee in Employee List</td>
+<td></td>
+<td>6</td>
+<td>tests.PIMAddEditEmployeeTests@3c19aaa5</td></tr>
+<tr>
+<td title='tests.Leave.verifyLeaveListPageOpens()'><b>verifyLeaveListPageOpens</b><br>Test class: tests.Leave<br>Test method: TC-LV-001 - Verify Leave List page opens successfully</td>
+<td></td>
+<td>0</td>
+<td>tests.Leave@3349e9bb</td></tr>
+<tr>
+<td title='tests.LoginTests.emptyUsernameAndPasswordShowRequiredMessages()'><b>emptyUsernameAndPasswordShowRequiredMessages</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.LoginTests.refreshAfterSuccessfulLoginKeepsDashboardAccessible()'><b>refreshAfterSuccessfulLoginKeepsDashboardAccessible</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>2</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.DashboardTests.adminSidebarOpensSystemUsers()'><b>adminSidebarOpensSystemUsers</b><br>Test class: tests.DashboardTests<br>Test method: TC-DSH-03 | Admin sidebar item opens System Users</td>
+<td></td>
+<td>1</td>
+<td>tests.DashboardTests@35e2d654</td></tr>
+<tr>
+<td title='tests.LoginTests.successfulLoginAfterFailedAttempt()'><b>successfulLoginAfterFailedAttempt</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>3</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.PIMEmployeeListTests.verifyEmployeeListPageAndHeading()'><b>verifyEmployeeListPageAndHeading</b><br>Test class: tests.PIMEmployeeListTests<br>Test method: TC-PIM-LIST-01: Verify Employee List Page</td>
+<td></td>
+<td>0</td>
+<td>tests.PIMEmployeeListTests@1bd4fdd</td></tr>
+<tr>
+<td title='tests.LoginTests.invalidPasswordShowsGenericError()'><b>invalidPasswordShowsGenericError</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.LoginTests.loginButtonIsVisible()'><b>loginButtonIsVisible</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.LoginTests.loginPageTitleIsOrangeHrm()'><b>loginPageTitleIsOrangeHrm</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.LoginTests.whitespaceOnlyUsernameIsRejected()'><b>whitespaceOnlyUsernameIsRejected</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.PIMEmployeeListTests.searchByEmployeeIdReturnsMatchingEmployee()'><b>searchByEmployeeIdReturnsMatchingEmployee</b><br>Test class: tests.PIMEmployeeListTests<br>Test method: TC-PIM-LIST-07: Search by Employee ID</td>
+<td></td>
+<td>2</td>
+<td>tests.PIMEmployeeListTests@1bd4fdd</td></tr>
+<tr>
+<td title='tests.LoginTests.validUsernameAndPassword()'><b>validUsernameAndPassword</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.LoginTests.veryLongUsernameIsRejected()'><b>veryLongUsernameIsRejected</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.PIMEmployeeListTests.verifyPaginationWhenAvailable()'><b>verifyPaginationWhenAvailable</b><br>Test class: tests.PIMEmployeeListTests<br>Test method: TC-PIM-LIST-05: Verify Pagination</td>
+<td></td>
+<td>0</td>
+<td>tests.PIMEmployeeListTests@1bd4fdd</td></tr>
+<tr>
+<td title='tests.Leave.verifyLeaveListTable()'><b>verifyLeaveListTable</b><br>Test class: tests.Leave<br>Test method: TC-LV-004 - Verify Leave List table is displayed</td>
+<td></td>
+<td>0</td>
+<td>tests.Leave@3349e9bb</td></tr>
+<tr>
+<td title='tests.LoginTests.veryLongPasswordIsRejected()'><b>veryLongPasswordIsRejected</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>2</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+<tr>
+<td title='tests.PIMAddEditEmployeeTests.bothRequiredNameFieldsAreValidatedWhenEmpty()'><b>bothRequiredNameFieldsAreValidatedWhenEmpty</b><br>Test class: tests.PIMAddEditEmployeeTests<br>Test method: TC-PIM-ADD-05: First Name and Last Name are both required</td>
+<td></td>
+<td>1</td>
+<td>tests.PIMAddEditEmployeeTests@3c19aaa5</td></tr>
+<tr>
+<td title='tests.PIMAddEditEmployeeTests.firstNameAcceptsMaximumLengthOfThirtyCharacters()'><b>firstNameAcceptsMaximumLengthOfThirtyCharacters</b><br>Test class: tests.PIMAddEditEmployeeTests<br>Test method: TC-PIM-ADD-06: First Name accepts exactly 30 characters</td>
+<td></td>
+<td>0</td>
+<td>tests.PIMAddEditEmployeeTests@3c19aaa5</td></tr>
+<tr>
+<td title='tests.PIMEmployeeListTests.searchUsingEmployeeNameAndIdTogether()'><b>searchUsingEmployeeNameAndIdTogether</b><br>Test class: tests.PIMEmployeeListTests<br>Test method: TC-PIM-LIST-09: Search Using Combined Filters</td>
+<td></td>
+<td>4</td>
+<td>tests.PIMEmployeeListTests@1bd4fdd</td></tr>
+<tr>
+<td title='tests.LoginTests.dashboardRedirectsToLoginWithoutAuthentication()'><b>dashboardRedirectsToLoginWithoutAuthentication</b><br>Test class: tests.LoginTests</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTests@2d7275fc</td></tr>
+</table><p>
+</body>
+</html>
